@@ -27,8 +27,8 @@ The Grants Content Kit helps organizations write award-winning grants faster and
 The Home tab shows important information about your current and past grant proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
 
 ### Edit a Proposal from the Home Tab
-1. Click the Application Name of the Application you’d like to edit. Users can also make edits to the Description or Status fields by hovering over the field and clicking the pencil icon. 
-2. Once editing, make the necessary changes.
+1. Click the **Application Name** of an existing proposal to open. You can also edit the Description and Status fields by hovering over the field and clicking the pencil icon. 
+2. Once the editor opens, make changes to the proposal.
 3. Save your changes. 
 4. To see the updated Status of the application, refresh your page. 
 
