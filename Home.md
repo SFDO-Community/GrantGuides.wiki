@@ -24,7 +24,7 @@ The Grants Content Kit helps organizations write award-winning grant proposals f
 
 # Use the Grants Content Kit
 ## Home Tab
-The Home tab shows important information about your current and past grant proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
+The Home tab shows important information about your current and past proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
 
 ### Edit an Existing Proposal
 1. Click the **Application Name** of an existing proposal to open. You can also edit the Description and Status fields by hovering over the field and clicking the pencil icon. 
