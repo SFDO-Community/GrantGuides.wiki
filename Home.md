@@ -21,6 +21,42 @@ The Grants Content Kit helps organizations write award-winning grants faster and
 * Click on the GGW User Permissions
 * Select 'Manage Assignments' and assign any Grants Content Kit user to that permission set
 
+# Use Grants Content Kit
+## Home Tab:
+This page showcases important information about your current and past grant proposals. This page is customizable and can showcase information that is important to you and your organization. By default this page will show three listviews for various proposal types and two graphs. Users can also create a new grant from this page.
+
+### Edit a Proposal from the Home Tab:
+Click the Application Name of the Application you’d like to edit. Users can also make edits to the description or status by hovering over the field and selecting the pencil icon. Once editing, make the necessary changes and select Save. Text updates such as description will be reflected immediately. If the status field that will update the view a proposal will appear in is changed, leverage the refresh buttons or refresh the entire page.
+
+### Create a new Grant Proposal:
+To begin a new grant proposal, select the ‘Start New Grant Application’ button on the Home tab.
+In the next screen, you have the option to name and configure the grant proposal.
+1. Grant Name: Select a unique name to call your grant proposal
+2. Suggested sections to include: A list of common proposal sections seen on most grants. Select the section by checking off the box.
+3. Search for sections: Users can search for sections that they do not see in the suggested section list. To search for a section click in the search box and begin typing. Results will appear once you begin to type. If you are unable to find a section in the suggested section or by searching, you can create a new section.
+4. Creating a new section: Users can create a new section if the specific section they need does not exist. To do so type the name of the new section in the provided box and select ‘New Section’. Once created, the new section will appear in the ‘Suggested sections to include’ column. **Newly created sections will exist for this and all future grant proposals.
+
+## Grant Editor Tab:
+The Grant Editor Tab is where you’ll create and edit grant proposals. If a grant hasn’t been created or selected, this tab will appear blank. Otherwise, this tab will populate with the proposal that was last being edited.
+
+### Create or Edit Content Blocks in Grant Editor Page
+The Grant Editor Page is intended to allow grant writers a way to quickly build a grant proposal leveraging saved content and creating new content.
+
+Each proposal section has a menu to complete specific actions to that particular content section.
+1. Add Block - Add saved content from your Content Block library. **Only content blocks associated with that section can be added.
+2. Edit Block - Opens the rich text editor to allow for editing of the content block.
+1. * Save - Saves edits made to that content block for that particular section. Changes to a content section are not saved until this is selected. Users will know that they have saved because the rich text editor will close.
+1. * Refresh to see your changes.
+1. * Add to library - Allows users to save a content block to the library.
+1. * Delete - Delete the section from the Grant Editor
+
+### Additional Actions on the Grant Editor Page
+1. Reorder - update order of the sections that appear. Use this feature to add a new section that isn’t currently in the Grant Editor.
+1. Use the refresh button if you make a change that you aren’t seeing appear in the Grant Editor page.
+1. Export - Export your Grant Application to a pdf.
+
+
+
 # Developer Documentation
 
 ## Create a Scratch Org
@@ -65,7 +101,7 @@ This page `GGW_GrantPreview` implimented using standard APEX controller extensio
 
 The HTML/CSS styles for this page `GGW_GrantPreview` are managed as static resource. The CSS file is in a folder `resources/css/ggw_grant_preview.css`
 
-## Read All About It
+## Developer Resources
 
 - [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
 - [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
