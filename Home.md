@@ -1,6 +1,18 @@
 # Grants Content Kit
+Community-based organizations are often small and scrappy with limited time and resources. They need funding in order to continue to serve their communities and oftentimes secure that funding through grants. [Global philanthropic funding](https://www.salesforce.com/news/stories/salesforce-gives-11m-to-restore-ecosystems-and-advance-climate-justice/) related to climate change is minimal compared with the scale of the challenge and securing that funding is competitive. Grant writing is a long and tedious process that is often not a staffed position at a CBO. There is also a considerable amount of turnover at these smaller organizations which means institutional knowledge often leaves with that turnover. The staff member writing grants needs assistance crafting their message and telling their story in order to write winning grants and secure funding.
+
+
+# About
 
 The Grants Content Kit helps organizations write award-winning grants faster and more easily. Co-designed and developed by our Community of volunteers who participated in the [Climate Justice Impact Lab](https://www.salesforce.org/blog/impact-labs-three-climate-justice/?_ga=2.248248132.297731808.1659462956-2124390505.1659462956), the Grants Content Kit was developed for community-based organizations focused on climate justice who struggle to tell their story and write winning grants. The kit stores and organizes grant proposal content in Salesforce, allowing grant writers to streamline applications starting with their best content. 
+
+## Data Model
+
+![Grants app Data Model](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/Grants_App_Data_Model.png?raw=true)
+
+## Workflow
+
+![GrantGuides Storyboard UX](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/GrantGuides_Storyboard_Flow.png?raw=true)
 
 # Get Grants Content Kit
 1. Install as unlocked package: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000001B8vsAAC
