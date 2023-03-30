@@ -44,18 +44,76 @@ The Grant Editor Page is intended to allow grant writers a way to quickly build 
 
 Each proposal section has a menu to complete specific actions to that particular content section.
 1. Add Block - Add saved content from your Content Block library. **Only content blocks associated with that section can be added.
-2. Edit Block - Opens the rich text editor to allow for editing of the content block.
-1. * Save - Saves edits made to that content block for that particular section. Changes to a content section are not saved until this is selected. Users will know that they have saved because the rich text editor will close.
-1. * Refresh to see your changes.
-1. * Add to library - Allows users to save a content block to the library.
-1. * Delete - Delete the section from the Grant Editor
+1. Edit Block - Opens the rich text editor to allow for editing of the content block.
+1. Save - Saves edits made to that content block for that particular section. Changes to a content section are not saved until this is selected. Users will know that they have saved because the rich text editor will close.
+1. Refresh to see your changes.
+1. Add to library - Allows users to save a content block to the library.
+1. Delete - Delete the section from the Grant Editor
 
 ### Additional Actions on the Grant Editor Page
 1. Reorder - update order of the sections that appear. Use this feature to add a new section that isn’t currently in the Grant Editor.
 1. Use the refresh button if you make a change that you aren’t seeing appear in the Grant Editor page.
 1. Export - Export your Grant Application to a pdf.
 
+## Grant Applications:
+Use this tab to edit any grant proposal in your system or create a new grant proposal record (note, we recommend you create all new grant proposals from the Start New Grant Application button on the Home tab so you can configure the desired sections at the same time). To see all Grant Applications, select the down arrow under Grant Applications and select the ‘All’ view. Leverage the ‘pin’ icon to default to All going forward.
 
+### Edit a Grant Application
+Select a Grant Application by clicking on the name of the grant in the GGW Grant Application Name. This will navigate you to the Grant Application Record. From here you can see important information about the grant and take actions on the selected Grant Application.
+
+1. Edit Application: Edit the content blocks and sections associated with that particular Grant Application. This is another way to edit the Grant Application, similar to the Grant Editor tab.
+1. Edit: Edit the Grant Application object. From here you can edit the Grant Application Name, Status, etc.
+1. Preview: Preview the completed grant proposal in PDF form to download.
+
+## Sections
+These are the various types of sections seen on grant proposals. Each section will store content either from an existing or new Content Block in the Grant Editor. Organizations can create sections and adjust the behavior of those sections to be recommended or suggested for all new Grant Applications.
+
+On the Sections tab, select the dropdown arrow below ‘Sections’ and select ‘All’. Once loaded, select the pin icon next to ‘All’ to pin the list to always show all of the existing sections. If no sections appear, that means that no sections exist in your instance. We recommend you create the following sections to begin with but also recognize that each organization is different and may have their own unique needs or naming conventions. Feel free to customize these as you like.
+
+* Program narrative
+* Executive summary
+* Statement of need
+* Project objectives
+* Plan of action
+* Goals and objectives
+* Budget narrative
+
+### Sections Details
+
+1. Section Name: Name used to identify the section
+1. Recommended: This section will appear checked in the New Grant Application flow initiated from the Start New Grant Application button on the Home tab.
+1. Suggested: This section will appear as a ‘Suggested section to include’ in the New Grant Application flow initiated from the Start New Grant Application button on the Home tab.
+1. Identifies the order that this Section will appear in the ‘Suggested sections to include’ in the New Grant Application flow initiated from the Start New Grant Application button on the Home tab.
+1. Section Details: Include unique details about the section so other users at your organization can quickly identify when to use a section.
+
+## Content Blocks
+
+Content blocks contain saved content that correspond to a Section. Content blocks can be edited or added from the Content Block tab. When first clicking on the Content Block tab, select the drop down under ‘Content Blocks’ and select the All view. Select the pin to default to this view every time you return to the content tab.
+
+### Create a new content block
+
+To create a new content block section, select ‘New’ on the Content Block tab.
+
+1. Content Block Name: Name used to identify the Content Block
+1. Description: The description section is where you will store the grant proposal content you want to save. The content saved in this field will be accessible in the Grant Editor.
+1. Short Description: Store information in this field to quickly identify the content block.
+1. Section: Identify the section this content block should be associated with. *If a content block is not associated with a section it will not appear when searching for saved content on the Grant Editor tab.
+
+### Edit a Content Block
+
+To edit a content block, select the down arrow all the way to the right of the record and select ‘edit’. Users can also click on the Content Block Name and once they are on the record page, select ‘Edit’ at the top of the page.
+
+### Clone a Content Block
+
+Content blocks can only be associated with a single section. In order to use a content block to be associated with multiple sections, users will have to create multiple copies of a single content block and update the Section for each to point to the desired sections.
+
+To clone a Content Block, select the Content Block Name of the content block you want to clone. Once on the record page for that particular content block, click the down arrow at the top right corner of the page next to Edit and select Clone.
+
+### Tagging
+
+The Grant Content Kit leverages Salesforce Topics to allow organizations to add tags to content blocks. This tagging can be used to quickly identify a winning content section or to categorize like content pieces with specific types of grant proposals.
+
+To use topics, you have to [enable](https://help.salesforce.com/s/articleView?id=sf.knowledge_topics.htm&type=5) them on the Content Block object.
 
 # Developer Documentation
 
