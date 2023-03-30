@@ -15,11 +15,11 @@ The Grants Content Kit helps organizations write award-winning grants faster and
 ![GrantGuides Storyboard UX](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/GrantGuides_Storyboard_Flow.png?raw=true)
 
 # Get Grants Content Kit
-1. Install as unlocked package: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000001B8vsAAC
-2. Assign GGW User Permissions permission set to Grants Content Kit user .
-* Click **Setup**, **Users**, and then **Permission Sets**.
-* Click **GGW User Permissions**.
-* Click **Manage Assignments** and assign any Grants Content Kit user to that permission set.
+1. Install the [package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000001B8vsAAC) into your org. 
+1. Assign GGW User Permissions permission set to Grants Content Kit user.
+> 1. Click **Setup**, **Users**, and then **Permission Sets**.
+> 1. Click **GGW User Permissions**.
+> 1. Click **Manage Assignments** and assign any Grants Content Kit user to that permission set.
 
 # Use the Grants Content Kit
 ## Home Tab
