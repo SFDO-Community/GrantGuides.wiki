@@ -26,16 +26,16 @@ The Grants Content Kit helps organizations write award-winning grants faster and
 ## Home Tab
 The Home tab shows important information about your current and past grant proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
 
-### Edit a Proposal from the Home Tab
+### Edit an Existing Proposal
 1. Click the **Application Name** of an existing proposal to open. You can also edit the Description and Status fields by hovering over the field and clicking the pencil icon. 
 2. Once the editor opens, make changes to the proposal.
 3. Save your changes. 
 4. To see the updated Status of the application, refresh your page. 
 
-### Create a New Grant Proposal
+### Create a New Proposal
 1. Click **Start New Grant Application**.
 2. Add details about your proposal. 
-  * Grant Name: Enter a unique name to call your grant proposal.
+  * Grant Name: Enter a unique name.
   * Suggested sections to include: Select the sections you want to include.
   * Search for sections: If you don't find a section in the Suggested Section list, search for a specific section. If you can't find a section in the suggested section or by searching, create a new section.
   * Create new section: Type the name of the new section and click **New Section**. The new section will appear under Suggested sections to include. Note: The new section will exist for this and all future grant proposals.
