@@ -22,13 +22,13 @@ The Grants Content Kit helps organizations write award-winning grants faster and
 * Select 'Manage Assignments' and assign any Grants Content Kit user to that permission set
 
 # Use Grants Content Kit
-## Home Tab:
+## Home Tab
 This page showcases important information about your current and past grant proposals. This page is customizable and can showcase information that is important to you and your organization. By default this page will show three listviews for various proposal types and two graphs. Users can also create a new grant from this page.
 
-### Edit a Proposal from the Home Tab:
+### Edit a Proposal from the Home Tab
 Click the Application Name of the Application you’d like to edit. Users can also make edits to the description or status by hovering over the field and selecting the pencil icon. Once editing, make the necessary changes and select Save. Text updates such as description will be reflected immediately. If the status field that will update the view a proposal will appear in is changed, leverage the refresh buttons or refresh the entire page.
 
-### Create a new Grant Proposal:
+### Create a new Grant Proposal
 To begin a new grant proposal, select the ‘Start New Grant Application’ button on the Home tab.
 In the next screen, you have the option to name and configure the grant proposal.
 1. Grant Name: Select a unique name to call your grant proposal
@@ -36,7 +36,7 @@ In the next screen, you have the option to name and configure the grant proposal
 3. Search for sections: Users can search for sections that they do not see in the suggested section list. To search for a section click in the search box and begin typing. Results will appear once you begin to type. If you are unable to find a section in the suggested section or by searching, you can create a new section.
 4. Creating a new section: Users can create a new section if the specific section they need does not exist. To do so type the name of the new section in the provided box and select ‘New Section’. Once created, the new section will appear in the ‘Suggested sections to include’ column. **Newly created sections will exist for this and all future grant proposals.
 
-## Grant Editor Tab:
+## Grant Editor Tab
 The Grant Editor Tab is where you’ll create and edit grant proposals. If a grant hasn’t been created or selected, this tab will appear blank. Otherwise, this tab will populate with the proposal that was last being edited.
 
 ### Create or Edit Content Blocks in Grant Editor Page
@@ -55,7 +55,7 @@ Each proposal section has a menu to complete specific actions to that particular
 1. Use the refresh button if you make a change that you aren’t seeing appear in the Grant Editor page.
 1. Export - Export your Grant Application to a pdf.
 
-## Grant Applications:
+## Grant Applications
 Use this tab to edit any grant proposal in your system or create a new grant proposal record (note, we recommend you create all new grant proposals from the Start New Grant Application button on the Home tab so you can configure the desired sections at the same time). To see all Grant Applications, select the down arrow under Grant Applications and select the ‘All’ view. Leverage the ‘pin’ icon to default to All going forward.
 
 ### Edit a Grant Application
