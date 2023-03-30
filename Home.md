@@ -16,10 +16,10 @@ The Grants Content Kit helps organizations write award-winning grants faster and
 
 # Get Grants Content Kit
 1. Install as unlocked package: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000001B8vsAAC
-2. Assign 'GGW User Permissions' permission set to Grants Content Kit user 
-* Go to Setup -> Users -> Permission Sets
-* Click on the GGW User Permissions
-* Select 'Manage Assignments' and assign any Grants Content Kit user to that permission set
+2. Assign GGW User Permissions permission set to Grants Content Kit user .
+* Click **Setup**, **Users**, and then **Permission Sets**.
+* Click **GGW User Permissions**.
+* Click **Manage Assignments** and assign any Grants Content Kit user to that permission set.
 
 # Use the Grants Content Kit
 ## Home Tab
