@@ -35,10 +35,10 @@ The Home tab shows important information about your current and past grant propo
 ### Create a New Grant Proposal
 1. Click **Start New Grant Application**.
 2. Name and configure your grant proposal. 
-  * Grant Name: Select a unique name to call your grant proposal
-  * Suggested sections to include: A list of common proposal sections seen on most grants. Select the section by checking off the box.
-  * Search for sections: Users can search for sections that they do not see in the suggested section list. To search for a section click in the search box and begin typing. Results will appear once you begin to type. If you are unable to find a section in the suggested section or by searching, you can create a new section.
-  * Creating a new section: Users can create a new section if the specific section they need does not exist. To do so type the name of the new section in the provided box and select ‘New Section’. Once created, the new section will appear in the ‘Suggested sections to include’ column. Note: Newly created sections will exist for this and all future grant proposals.
+  1. Grant Name: Select a unique name to call your grant proposal
+  2. Suggested sections to include: A list of common proposal sections seen on most grants. Select the section by checking off the box.
+  3. Search for sections: Users can search for sections that they do not see in the suggested section list. To search for a section click in the search box and begin typing. Results will appear once you begin to type. If you are unable to find a section in the suggested section or by searching, you can create a new section.
+  4. Creating a new section: Users can create a new section if the specific section they need does not exist. To do so type the name of the new section in the provided box and select ‘New Section’. Once created, the new section will appear in the ‘Suggested sections to include’ column. Note: Newly created sections will exist for this and all future grant proposals.
 3. Save your changes.
 
 ## Grant Editor Tab
