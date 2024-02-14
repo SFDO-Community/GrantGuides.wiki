@@ -145,9 +145,6 @@ The Grant Content Kit leverages Salesforce Topics to allow organizations to add 
 To use topics, you have to [enable](https://help.salesforce.com/s/articleView?id=sf.knowledge_topics.htm&type=5) them on the Content Block object.
 
 # Known Issues
-
-# Developer Documentation
-
 #### Generate Grant Previews is limited 
 
 To pass record context and parameters from Lightning to Visual Force requires keeping a state of current Grant record.
@@ -161,6 +158,9 @@ This solution leads to limit of user can export only current grant and not able 
 Only the current active Grant can export.
 
 There are no current other fixes for this limitation in Lightning Salesforce.
+
+# Developer Documentation
+
 ## Create a Scratch Org
 
 The GrantsGuides is a Salesforce DX project that can deploy to a target org in 2 methods.
