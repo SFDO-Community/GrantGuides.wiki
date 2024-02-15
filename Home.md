@@ -200,7 +200,9 @@ Home page layout has unknown item standard-Tags need to remove that
 ```
 App Menu - need to remove from repo it not required for any org.
 
-Activity
+For deployment to regular ORG need to enable Standard Tags feature available in classic. This can be done only from Classic Salesforce admin UI. Before deployment enable Tags using this [instruction](https://help.salesforce.com/s/articleView?id=sf.customize_tag_settings.htm&type=5)
+
+
 
 # Developer Documentation
 
