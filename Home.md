@@ -159,6 +159,49 @@ Only the current active Grant can export.
 
 There are no current other fixes for this limitation in Lightning Salesforce.
 
+#### Default metadata issues deploying to Production or sandbox org
+
+While deploy to full org current repo has these issues in metadata that needs to be removed from package
+
+Reports and Dashboard Folders are shared to specific user ID that only for scratch but will never exists on other target org as this examples
+
+Dashboard Folder
+
+`[test-kdhrnflzy1zq@example.com](mailto:test-kdhrnflzy1zq@example.com)`
+
+```
+<folderShares>
+    <accessLevel>Manage</accessLevel>
+    <sharedTo>test-kdhrnflzy1zq@example.com</sharedTo>
+    <sharedToType>User</sharedToType>
+</folderShares>
+```
+Report or Folder
+
+```
+<folderShares>
+    <accessLevel>Manage</accessLevel>
+    <sharedTo>test-kdhrnflzy1zq@example.com</sharedTo>
+    <sharedToType>User</sharedToType>
+</folderShares>
+```
+Home page layout has unknown item standard-Tags need to remove that
+
+```
+  <HomePageLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <narrowComponents>standard-CreateNew</narrowComponents>
+    **<narrowComponents>standard-Tags</narrowComponents>**
+    <narrowComponents>standard-RecentItems</narrowComponents>
+    <wideComponents>standard-Calendar</wideComponents>
+    <wideComponents>standard-Tasks</wideComponents>
+    <wideComponents>standard-ProcessWorkitems</wideComponents>
+    <wideComponents>standard-Dashboard</wideComponents>
+</HomePageLayout>
+```
+App Menu - need to remove from repo it not required for any org.
+
+Activity
+
 # Developer Documentation
 
 ## Create a Scratch Org
