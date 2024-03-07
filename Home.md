@@ -65,7 +65,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 4. **Save** your layout adjustments.
 
 ## Enable Topics for the Content Block Object
-1. In **Setup**, search for **Topics for Objects** using the Quick Find box, and open it.
+1. In **Setup**, search for 'Topics for Objects' using the Quick Find box, and click Topics for Objects.
 2. Scroll to find the Content Block object and click **Edit**.
 3. Check the option to **Enable Topics** for the Content Block object.
 4. **Save** to apply your changes.
