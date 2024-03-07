@@ -40,11 +40,41 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 
 # Get Grants Content Kit
 1. Install the [package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qq4HAAQ) in your org. 
-1. Assign the GGW User Permissions permission set to a user.
-> 1. Click **Setup**, **Users**, and then **Permission Sets**.
-> 1. Click **GGW User Permissions**.
-> 1. Click **Manage Assignments**, and then assign users to that permission set.
-> 1. Save your changes.
+
+# Configure Essential Settings and Features
+
+## Assign the GGW User Permissions Permission Set to a User
+1. Navigate to **Setup**, go to **Users**, and select **Permission Sets**.
+2. Select **GGW User Permissions**.
+3. Click **Manage Assignments**, then assign users to this permission set.
+4. **Save** your changes to confirm the correct permissions are assigned.
+
+## Enable Collaboration with Chatter
+1. In **Setup**, enter `Chatter Settings` in the Quick Find box, and select **Chatter Settings**.
+2. Verify Chatter is enabled. If not, activate it for your organization.
+3. Ensure **Feed Tracking** is enabled for the Grant Application object to allow updates and collaboration.
+   - Use Quick Find to locate **Feed Tracking**, navigate to the Grant Application object, and enable feed tracking. Click **Save**.
+4. From a Grant Application record page, click the gear icon and select 'Edit Page'.
+5. Update the Record Page Layout by incorporating the **Chatter** component.
+6. **Save** your layout adjustments.
+
+## Add Path for Status to Visualize Grant Application Progress
+1. From **Setup**, use the Quick Find box to search for **Path Settings** and enable it.
+2. On a Grant Application record page, click the gear icon and select 'Edit Page'.
+3. Incorporate the **Path** component into the Record Page Layout.
+4. **Save** your layout adjustments.
+
+## Enable Topics for the Content Block Object
+1. In **Setup**, search for **Topics for Objects** using the Quick Find box, and open it.
+2. Scroll to find the Content Block object and click **Edit**.
+3. Check the option to **Enable Topics** for the Content Block object.
+4. **Save** to apply your changes.
+5. On a Content Block record page, edit the layout by adding the **Topics** component to facilitate tagging and categorization.
+6. **Save** your layout adjustments.
+
+## Finalize Configuration
+With Chatter and a Path set up, alongside Topics enabled for the Content Block object, your Salesforce environment is primed for effective grant management. These features enhance team collaboration, provide clear tracking of grant application progress, and streamline content organization, setting the stage for successful grant acquisition efforts.
+
 
 # Use the Grants Content Kit
 ## Home Tab
