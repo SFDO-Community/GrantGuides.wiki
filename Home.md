@@ -75,6 +75,46 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 ## Finalize Configuration
 With Chatter and a Path set up, alongside Topics enabled for the Content Block object, your Salesforce environment is primed for effective grant management. These features enhance team collaboration, provide clear tracking of grant application progress, and streamline content organization, setting the stage for successful grant acquisition efforts.
 
+# Customizing the Grants Content Kit
+
+Enhance your Grants Application process by integrating key data directly into your grant management workflow. Follow these steps to add an Opportunity lookup field and create cross-object formula fields to your Grant Application records in Salesforce. This allows for more streamlined tracking of funding opportunities and better visibility into related financial details.
+
+## Adding an Opportunity Lookup Field to Grant Applications
+
+1. **Navigate to the Object Manager:** In Salesforce, access Setup and select Object Manager.
+2. **Find and Select the Grant Application Object:** Search for and click on the Grant Application object in the list.
+3. **Create New Field:** Go to the Fields & Relationships section and click on "New".
+4. **Select Field Type:** Opt for "Lookup Relationship" and click "Next".
+5. **Field Details:**
+   - **Field Label:** Enter "Opportunity".
+   - **Description and Help Text:** Provide concise guidance for future users.
+6. **Configure Field:** Choose "Opportunity" as the related object to link each Grant Application to a specific funding opportunity.
+7. **Set Field Details:** Adjust visibility and page layout settings based on your organizational requirements.
+8. **Save the Field:** Complete the setup to add the new Opportunity lookup field to your Grant Application page layouts.
+
+## Creating Cross-Object Formula Fields
+
+### Account Name
+
+1. **Create New Formula Field:** Within Fields & Relationships for the Grant Application object, select "New" and choose "Formula" as the field type.
+2. **Field Details:** Name the field "Related Account Name" and provide a description and help text.
+3. **Define the Formula:** Select "Text" as the return type. Use the formula `Opportunity__r.Account.Name` to reference the Account Name from the related Opportunity. Ensure accuracy with "Check Syntax".
+4. **Complete Configuration:** Adjust visibility and page layout settings as needed.
+
+### Opportunity Amount
+
+1. **Create New Formula Field:** Repeat the steps above, selecting "Formula" as the field type.
+2. **Field Details:** Name this field "Opportunity Amount" and add a description and help text.
+3. **Define the Formula:** Choose "Currency" as the return type and use `Opportunity__r.Amount` to reference the funding amount. Verify the formula with "Check Syntax".
+4. **Complete Configuration:** Adjust visibility and page layout settings to suit your needs.
+
+## Finalizing Your Configuration
+
+- **Review and Test:** Inspect your Grant Application page layouts to ensure the new fields are correctly integrated and visible.
+- **Test the Functionality:** Create or edit a Grant Application record to confirm that both the Opportunity lookup field and the formula fields for Account Name and Opportunity Amount are functioning as intended.
+
+By meticulously following these steps, your Grants Content Kit will be enhanced with capabilities that streamline the linkage of grant applications to specific funding opportunities and automate the pulling in of relevant financial data. This improvement in your grant management process will lead to increased efficiency and effectiveness.
+
 
 # Use the Grants Content Kit
 ## Home Tab
