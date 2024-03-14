@@ -39,7 +39,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 ![GrantGuides Storyboard UX](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/GrantGuides_Storyboard_Flow.png?raw=true)
 
 # Get Grants Content Kit
-1. Install the [package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qq4HAAQ) in your org. 
+1. Install the [package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qq5ZAAQ) in your org. 
 
 # Configure Essential Settings and Features
 
