@@ -121,7 +121,8 @@ By meticulously following these steps, your Grants Content Kit will be enhanced 
 ## Home Tab
 The Home tab shows important information about your current and past proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
 
-*To get started click [Initialize Sample Data]
+**1. To get started click [Initialize Sample Data]**
+
 <img width="1079" alt="Screenshot 2024-06-12 at 5 26 16 PM" src="https://github.com/SFDO-Community/GrantGuides/assets/35714113/71c394c9-72c5-4b92-935a-1f69a4a3e590">
 
 ### Edit an Existing Proposal
