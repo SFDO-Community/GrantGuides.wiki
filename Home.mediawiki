@@ -40,6 +40,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 
 # Get Grants Content Kit
 1. Install the [package](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qq63AAA) in your org. 
+2. Install for all users (control access via permission set as noted below)
 
 # Configure Essential Settings and Features
 
@@ -119,6 +120,9 @@ By meticulously following these steps, your Grants Content Kit will be enhanced 
 # Use the Grants Content Kit
 ## Home Tab
 The Home tab shows important information about your current and past proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
+
+*To get started click [Initialize Sample Data]
+<img width="1079" alt="Screenshot 2024-06-12 at 5 26 16 PM" src="https://github.com/SFDO-Community/GrantGuides/assets/35714113/71c394c9-72c5-4b92-935a-1f69a4a3e590">
 
 ### Edit an Existing Proposal
 1. Click the **Application Name** of an existing proposal to open. You can also edit the Description and Status fields by hovering over the field and clicking the pencil icon. 
