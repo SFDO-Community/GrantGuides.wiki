@@ -42,7 +42,9 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 1. Install the package in your org. 
 
 [ Managed Package version ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qqHSAAY) 
+
 [ Unlocked Package version ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qqHcAAI) 
+
 2. Install for all users (control access via permission set as noted below)
 
 # Configure Essential Settings and Features
