@@ -32,7 +32,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 
 ## Data Model
 
-![Grants app Data Model](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/Grants_App_Data_Model.png?raw=true)
+![Grants app Data Model](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/Grants_App_Data_Model_update.png?raw=true)
 
 ## Workflow
 
