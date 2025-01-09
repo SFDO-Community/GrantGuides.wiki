@@ -293,7 +293,7 @@ The GrantsGuides project is a component of the Salesforce Open Commons program. 
 Deploy as metadata using scratch or developer org.
 
 If you are a developer and want to customize or test-drive this app in a scratch org, this repo provides a helper script that allows for Quick Start. Follow bellow commands to set up a new scratch org.
-1. Setup SalesforceDX. [See Developer Resources to setup Salesforce DX](https://github.com/SFDO-Community/GrantGuides/wiki/Home/_edit#developer-resources).
+1. Setup SalesforceDX. [See Developer Resources to setup Salesforce DX](https://github.com/SFDO-Community/GrantGuides/wiki#developer-resources).
 1. [Set up CumulusCI](https://cumulusci.readthedocs.io/en/latest/tutorial.html)
 1. Clone the GrantsGuides project via Github using `git clone https://github.com/SFDO-Community/GrantGuides.git`
 1. Go to the project `cd GrantGuides`.
