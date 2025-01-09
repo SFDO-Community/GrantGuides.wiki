@@ -41,8 +41,8 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 # Get Grants Content Kit
 1. Install the package in your org. 
 
-[ Managed Package version ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qqHSAAY)   &nbsp;  &nbsp; 
-[ Unlocked Package version ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t8a000000qqHcAAI) 
+[ Managed Package version ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008WwoKAAS)   &nbsp;  &nbsp; 
+
 
 2. Install for all users (control access via permission set as noted below)
 
@@ -285,21 +285,24 @@ For deployment to regular ORG need to enable Standard Tags feature available in 
 
 # Developer Documentation
 
-## Create a Scratch Org
+The GrantsGuides project is a component of the Salesforce Open Commons program. There are two ways you can contribute:
+* If you are a point-and-click developer, you can use your GitHub credentials to contribute via Metecho.
+* Alternatively, you can clone the GrantsGuides project to your local machine and contribute using SalesforceDX and CumulusCI. 
 
-The GrantsGuides is a Salesforce DX project that can deploy to a target org in 2 methods.
-
+## Salesforce Scratch Org development with SalesforceDX and CumulusCI.
 Deploy as metadata using scratch or developer org.
 
 If you are a developer and want to customize or test-drive this app in a scratch org, this repo provides a helper script that allows for Quick Start. Follow bellow commands to set up a new scratch org.
+1. Setup SalesforceDX. [See Developer Resources to setup Salesforce DX](https://github.com/SFDO-Community/GrantGuides/wiki/Home/_edit#developer-resources).
+1. [Set up CumulusCI](https://cumulusci.readthedocs.io/en/latest/tutorial.html)
+1. Clone the GrantsGuides project via Github using `git clone https://github.com/SFDO-Community/GrantGuides.git`
+1. Go to the project `cd GrantGuides`.
+1. Use the following branch naming convention `$ git checkout -b feature/<issue-number>`.
+1. Run `cci flow run dev_org --org dev` to deploy this project.
+1. After your done with your development, you can run `cci task run run_tests --org dev` to run all the apex tests.
+1. Push your changes to Github with `git push --set-upstream origin feature/<issue-number`, this will kick off a Github Action to run a feature build.
 
-```
-$ git clone https://github.com/Salesforce-org-Impact-Labs/GrantGuides.git
 
-$ cd GrantGuides
-
-$ scripts/dx/dxorg <org alias> <OPTIONAL: days for scratch org. Default 30>
-```
 After this script executes the new scratch org will be created from your DevHub and source code pushed to new org. At this point you are ready to test and build. Happy blazing new trails.
 
 There are other usefull `sfdx` helper scripts can be found in `scripts/dx` directory:
@@ -315,10 +318,6 @@ Grants Content Kit app is using Topics to tag content, the target org needs to e
 ## How Do You Plan to Deploy Your Changes?
 
 Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
-
-## Configure Your Salesforce DX Project
-
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
 
 ## Grant Preview/Export
 Preview grant document is implemented using VisualForce page rendered as PDF that enables user to view and download a document.
