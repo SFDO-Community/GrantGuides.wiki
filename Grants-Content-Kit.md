@@ -37,17 +37,29 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 
 ![GrantGuides Storyboard UX](https://github.com/Salesforce-org-Impact-Labs/GrantGuides/blob/main/images/GrantGuides_Storyboard_Flow.png?raw=true)
 
-# Get Grants Content Kit
-1. Install the package in your org. 
+## New Custom Objects
+* Grant Application - Main header object to manage and create Grant applications and related content
+* Content Block - Block of content, text with attributes used in Grant application
+* Section - Dynamic Sections
+* Selected Item - Junction link for Grant application and content blocks
+* GGW Grant State - Temporary store object keep state of user current application to share among screens.
+
+## New Custom Reports
+* Grant Key Metrics Report
+* Grant Status Report
+* Won Grants Over Time
+
+
+# Install Grants Content Kit
+1. Click on the installation link:  
 
 [ Managed Package version ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008WwoKAAS)   &nbsp;  &nbsp; 
 
+2. Install for Admins Only (control access via permission set as noted below)
 
-2. Install for all users (control access via permission set as noted below)
+# Post-Installation Steps
 
-# Configure Essential Settings and Features
-
-## Assign the GGW User Permissions Permission Set to a User
+## Assign User Permissions
 1. Navigate to **Setup**, go to **Users**, and select **Permission Sets**.
 2. Select **GGW User Permissions**.
 3. Click **Manage Assignments**, then assign users to this permission set.
