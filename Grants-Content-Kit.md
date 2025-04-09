@@ -67,28 +67,32 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 3. Click **Manage Assignments**, then assign users to this permission set.
 4. **Save** your changes to confirm the correct permissions are assigned.
 
+## Enable Topics for the Content Block Object
+1. In **Setup**, search for 'Topics for Objects' using the Quick Find box, and click Topics for Objects.
+**Enable Topics**
+2. Scroll to find the Content Block object and click **Edit**.
+3. Check the option to **Enable Topics** for the Content Block object.
+4. **Save** to apply your changes.
+5. On a Content Block record page, edit the layout by adding the **Topics** component to facilitate tagging and categorization.
+6. **Save** your layout adjustments.
+
 ## Enable Collaboration with Chatter
 1. In **Setup**, enter `Chatter Settings` in the Quick Find box, and select **Chatter Settings**.
 2. Verify Chatter is enabled. If not, activate it for your organization.
 3. Ensure **Feed Tracking** is enabled for the Grant Application object to allow updates and collaboration.
    - Use Quick Find to locate **Feed Tracking**, navigate to the Grant Application object, and enable feed tracking. Click **Save**.
 4. From a Grant Application record page, click the gear icon and select 'Edit Page'.
+   - The topics component is already on the grant application record page.  So you need to enable topics on the object before editing the page  Go to setup - topics for objects - grant applications - enable topics.  
 5. Update the Record Page Layout by incorporating the **Chatter** component.
 6. **Save** your layout adjustments.
+7. When you save the page, you need to activate.  And you must assign as org default AND as APP DEFAULT (else the managed page will still override the org default in the GCK App)
+8. You must be in the GCK app to see the ‘edit application’ custom button.  Should indicate this in here somewhere, not sure where yet.
+
 
 ## Add Path for Status to Visualize Grant Application Progress
 1. From **Setup**, use the Quick Find box to search for **Path Settings** and enable it.
 2. On a Grant Application record page, click the gear icon and select 'Edit Page'.
-3. Incorporate the **Path** component into the Record Page Layout.
-4. **Save** your layout adjustments.
-
-## Enable Topics for the Content Block Object
-1. In **Setup**, search for 'Topics for Objects' using the Quick Find box, and click Topics for Objects.
-2. Scroll to find the Content Block object and click **Edit**.
-3. Check the option to **Enable Topics** for the Content Block object.
-4. **Save** to apply your changes.
-5. On a Content Block record page, edit the layout by adding the **Topics** component to facilitate tagging and categorization.
-6. **Save** your layout adjustments.
+3. **Save** your layout adjustments.
 
 ## Finalize Configuration
 With Chatter and a Path set up, alongside Topics enabled for the Content Block object, your Salesforce environment is primed for effective grant management. These features enhance team collaboration, provide clear tracking of grant application progress, and streamline content organization, setting the stage for successful grant acquisition efforts.
@@ -109,8 +113,12 @@ Enhance your Grants Application process by integrating key data directly into yo
 6. **Configure Field:** Choose "Opportunity" as the related object to link each Grant Application to a specific funding opportunity.
 7. **Set Field Details:** Adjust visibility and page layout settings based on your organizational requirements.
 8. **Save the Field:** Complete the setup to add the new Opportunity lookup field to your Grant Application page layouts.
+9. Add FLS to the permission set
+
 
 ## Creating Cross-Object Formula Fields
+**UPDATE** - The recommendation is to use dynamic forms, instead of adding cross object formula fields. Make entire page layout with dynamic forms, and add whatever fields you need from there.
+
 
 ### Account Name
 
@@ -138,7 +146,7 @@ By meticulously following these steps, your Grants Content Kit will be enhanced 
 ## Home Tab
 The Home tab shows important information about your current and past proposals. This page is customizable and can include information that's important to you and your organization. By default, this page shows lists of various proposal types and two graphs. You can also create a new grant from this page.
 
-**1. To get started click [Initialize Sample Data]**
+**1. To get started click [Initialize Sample Data]** This populates default text in the pre-defined content blocks and creates the default sections
 
 <img width="1079" alt="Screenshot 2024-06-12 at 5 26 16 PM" src="https://github.com/SFDO-Community/GrantGuides/assets/35714113/71c394c9-72c5-4b92-935a-1f69a4a3e590">
 
@@ -146,7 +154,7 @@ The Home tab shows important information about your current and past proposals. 
 1. Click the **Application Name** of an existing proposal to open. You can also edit the Description and Status fields by hovering over the field and clicking the pencil icon. 
 2. Once the editor opens, make changes to the proposal.
 3. Save your changes. 
-4. To see the updated Status of the application, refresh your page. 
+4. To see the updated Status of the application, refresh your page, if you don't see the update instantly. 
 
 ### Create a New Proposal
 1. Click **Start New Grant Application**.
@@ -156,6 +164,10 @@ The Home tab shows important information about your current and past proposals. 
   * Search for sections: If you don't find a section in the Suggested Section list, search for a specific section. If you can't find a section in the suggested section or by searching, create a new section.
   * Create new section: Type the name of the new section and click **New Section**. The new section will appear under Suggested sections to include. Note: The new section will exist for this and all future grant proposals.
 3. Save your changes.
+4. To edit an existing proposal: a. Click the + icon to select a saved content block 
+b. Click ‘select’ to add the text to the application
+c. Click ‘save’ to close the modal
+
 
 ## Grant Editor Tab
 The Grant Editor Tab is where you’ll create and edit grant proposals. If a grant hasn’t been created or selected, this tab will appear blank. Otherwise, this tab will populate with the proposal that was last being edited.
@@ -172,18 +184,18 @@ Each proposal section has a menu to complete specific actions to that particular
 1. Delete - Delete the section from the Grant Editor
 
 ### Additional Actions on the Grant Editor Page
-1. Reorder - update order of the sections that appear. Use this feature to add a new section that isn’t currently in the Grant Editor.
+1. Manage Sections - update order of the sections that appear. Use this feature to add a new section that isn’t currently in the Grant Editor.
 1. Use the refresh button if you make a change that you aren’t seeing appear in the Grant Editor page.
-1. Export - Export your Grant Application to a pdf.
+1. Export - Export your Grant Application to a pdf or word doc.
 
 ## Grant Applications
 Use this tab to edit any grant proposal in your system or create a new grant proposal record (note, we recommend you create all new grant proposals from the Start New Grant Application button on the Home tab so you can configure the desired sections at the same time). To see all Grant Applications, select the down arrow under Grant Applications and select the ‘All’ view. Leverage the ‘pin’ icon to default to All going forward.
 
 ### Edit a Grant Application
-Select a Grant Application by clicking on the name of the grant in the GGW Grant Application Name. This will navigate you to the Grant Application Record. From here you can see important information about the grant and take actions on the selected Grant Application.
+Select a Grant Application by clicking on the name of the grant in the Grant Application Name. This will navigate you to the Grant Application Record. From here you can see important information about the grant and take actions on the selected Grant Application.
 
 1. Edit Application: Edit the content blocks and sections associated with that particular Grant Application. This is another way to edit the Grant Application, similar to the Grant Editor tab.
-1. Edit: Edit the Grant Application object. From here you can edit the Grant Application Name, Status, etc.
+1. Edit: Edit the Edit the Grant Application Record. From here you can edit the Grant Application Name, Status, etc.
 1. Preview: Preview the completed grant proposal in PDF form to download.
 
 ## Sections
@@ -191,13 +203,18 @@ These are the various types of sections seen on grant proposals. Each section wi
 
 On the Sections tab, select the dropdown arrow below ‘Sections’ and select ‘All’. Once loaded, select the pin icon next to ‘All’ to pin the list to always show all of the existing sections. If no sections appear, that means that no sections exist in your instance. We recommend you create the following sections to begin with but also recognize that each organization is different and may have their own unique needs or naming conventions. Feel free to customize these as you like.
 
+* Goals and objectives
 * Program narrative
 * Executive summary
 * Statement of need
 * Project objectives
 * Plan of action
-* Goals and objectives
 * Budget narrative
+* Contact information
+* Measurable Outcomes
+* Impact Narrative
+
+
 
 ### Sections Details
 
