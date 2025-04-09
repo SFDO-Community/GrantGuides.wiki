@@ -1,7 +1,7 @@
 Community-based organizations are often small and scrappy with limited time and resources. Funding is critical for them to continue serving their communities, and oftentimes funding is secured through grants. Grant writing is a long and tedious process that is often not a fully-staffed position. Considerable turnover at smaller organizations means institutional knowledge often leaves with that turnover. This ultimately impacts how an organization tells their story, writes winning grants, and secures funding. The Grants Content Kit stores and organizes proposal content in Salesforce, allowing grant writers to streamline applications starting with their best content.
 
 
-# Origin Story
+## Origin Story
 
 [Global philanthropic funding](https://www.salesforce.com/news/stories/salesforce-gives-11m-to-restore-ecosystems-and-advance-climate-justice/) related to climate change is minimal compared with the scale of the challenge and securing that funding is competitive. The Grants Content Kit was co-designed and developed by our Community of volunteers who participated in the [Climate Justice Impact Lab](https://www.salesforce.com/blog/impact-labs-grant-content-kit) for community-based organizations focused on climate justice who struggle to tell their stories and write winning grant applications. 
 
