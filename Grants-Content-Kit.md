@@ -239,7 +239,7 @@ To create a new content block section, select ‘New’ on the Content Block tab
 
 ### Edit a Content Block
 
-To edit a content block, select the down arrow all the way to the right of the record and select ‘edit’. Users can also click on the Content Block Name and once they are on the record page, select ‘Edit’ at the top of the page.
+To edit a content block, select ‘Edit’ at the top of the page. Users can also click on the Content Block Name and once they are on the record page, select ‘Edit’ at the top of the page.
 
 ### Clone a Content Block
 
@@ -251,7 +251,7 @@ To clone a Content Block, select the Content Block Name of the content block you
 
 The Grant Content Kit leverages Salesforce Topics to allow organizations to add tags to content blocks. This tagging can be used to quickly identify a winning content section or to categorize like content pieces with specific types of grant proposals.
 
-To use topics, you have to [enable](https://help.salesforce.com/s/articleView?id=sf.knowledge_topics.htm&type=5) them on the Content Block object.
+To use topics, you have to [enable](https://help.salesforce.com/s/articleView?id=experience.collab_admin_topics.htm&type=5) them on the Content Block object.
 
 # Known Issues
 #### Generate Grant Previews is limited 
@@ -309,7 +309,7 @@ Home page layout has unknown item standard-Tags need to remove that
 ```
 App Menu - need to remove from repo it not required for any org.
 
-For deployment to regular ORG need to enable Standard Tags feature available in classic. This can be done only from Classic Salesforce admin UI. Before deployment enable Tags using this [instruction](https://help.salesforce.com/s/articleView?id=sf.customize_tag_settings.htm&type=5)
+For deployment to regular ORG need to enable Standard Tags feature available in classic. This can be done only from Classic Salesforce admin UI. Before deployment enable Tags using this [instruction](https://help.salesforce.com/s/articleView?id=experience.collab_admin_topics.htm&type=5)
 
 
 
