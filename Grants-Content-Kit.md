@@ -84,9 +84,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 4. From a Grant Application record page, click the gear icon and select 'Edit Page'.
    - The topics component is already on the grant application record page.  So you need to enable topics on the object before editing the page  Go to setup - topics for objects - grant applications - enable topics.  
 5. Update the Record Page Layout by incorporating the **Chatter** component.
-6. **Save** your layout adjustments.
-7. When you save the page, you need to activate.  And you must assign as org default AND as APP DEFAULT (else the managed page will still override the org default in the GCK App)
-8. You must be in the GCK app to see the ‘edit application’ custom button.  Should indicate this in here somewhere, not sure where yet.
+6. **Save** your layout adjustments. NOTE - When you save the page, you need to activate it and assign as org default AND as APP DEFAULT (else the managed page will still override the org default in the GCK App)
 
 
 ## Add Path for Status to Visualize Grant Application Progress
