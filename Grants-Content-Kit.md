@@ -55,7 +55,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 # Install Grants Content Kit
 1. Click on the installation link:  
 
-[ Managed Package version - awaiting Security Review approval (](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tKf0000011MD4IAM)   &nbsp;  &nbsp; 
+[ Managed Package version - awaiting Security Review approval ( ](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tKf0000011MD4IAM)   &nbsp;  &nbsp; 
 
 2. Install for Admins Only (control access via permission set as noted below)
 
