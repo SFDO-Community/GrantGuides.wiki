@@ -72,13 +72,14 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 4. **Save** your changes to confirm the correct permissions are assigned.
 
 ## Enable Topics for the Content Block Object
+Pre-Step: To get started click [Initialize Sample Data] This populates default text in the pre-defined content blocks and creates the default sections
 1. In **Setup**, search for 'Topics for Objects' using the Quick Find box, and click Topics for Objects.
 **Enable Topics**
 2. Scroll to find the Content Block object and click **Edit**.
 3. Check the option to **Enable Topics** for the Content Block object.
 4. **Save** to apply your changes.
-5. On a Content Block record page, edit the layout by adding the **Topics** component to facilitate tagging and categorization.
-6. **Save** your layout adjustments.
+5. Confirm that Topics is on the Content Block record page: edit the layout by adding the **Topics** component to facilitate tagging and categorization.
+6. **Save** your layout adjustments if you needed to add it.
 
 ## Enable Collaboration with Chatter
 1. In **Setup**, enter `Chatter Settings` in the Quick Find box, and select **Chatter Settings**.
