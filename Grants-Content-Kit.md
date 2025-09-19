@@ -59,6 +59,11 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 
 2. Install for Admins Only (control access via permission set as noted below)
 
+## Known Error happens when Content Delivery has been Disabled - It's enabled by default in most orgs
+1. Verify that Admins have the User option "Receive Salesforce CRM Content Email Alerts" = ☑️ 
+2. From the Waffle: Navigate to "Content Deliveries and Public Links" and Enable "Content Deliveries feature can be enabled for users"
+
+
 # Post-Installation Steps
 
 ## Assign User Permissions
