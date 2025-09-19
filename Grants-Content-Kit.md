@@ -61,9 +61,7 @@ As a Grant Writer, I want to be a data-driven hero in creating compelling propos
 
 ### Known Error - If Content Delivery is Disabled (It's enabled by default in most orgs)
 1. Verify that the Install user has the User record option "Receive Salesforce CRM Content Email Alerts" enabled ☑️ 
-![alt](https://salesforce.enterprise.slack.com/files/U03JYU54BDK/F09F1CXC0JD/screenshot_2025-09-11_at_9.54.41.png)
 2. From the Waffle, navigate to "Content Deliveries and Public Links" and Enable ☑️ "Content Deliveries feature can be enabled for users"
-![alt](https://salesforce.enterprise.slack.com/files/U03JYU54BDK/F09EN1JJULA/screenshot_2025-09-11_at_9.57.36.png)
 
 # Post-Installation Steps
 
